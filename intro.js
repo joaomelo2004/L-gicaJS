@@ -117,3 +117,38 @@ console.log(subtracao)
 
 let soma = 100 + "5"
 console.log(soma)
+
+//Conversão
+Number("120") //output: 120
+parseInt("3.24") //output: 3 
+parseFloat("2.33") //output: 2.33
+String(20) //output: "20"
+// subtracao.toFixed(2) //output: 1005.00
+//pessoa.nome.toUpperCase() //output: "NAYARA"
+//pessoa.nome.toLowerCase() //output: "nayara"
+
+//Métodos de Saída
+console.log("Registra uma informação no console do navegador")
+alert("Estou mostrando uma informação para o usuário")
+
+//Métodos de entrada
+const nomeCompleto = prompt("Digite seu nome completo")
+const notificacoes = confirm("Aceita receber notificações?")
+
+// ------------------
+alert(nomeCompleto)
+
+//Operadores
+//Operadores arimétricos
+5 + 5               //10
+10 + Number("5")    //15
+3 - 2               //1
+3 * 2               //6
+10 / 2              //5
+10++                //11
+2--                 //1
+
+//Operadores atribuição
+2 += 2              //4
+10 -= 2             //8
+
